@@ -12,8 +12,8 @@ ios/.symlinks/
 ios/Flutter/Flutter.framework
 ios/Flutter/App.framework
 
-# Android
 android/.gradle/
+
 android/app/build/
 
 # Misc
